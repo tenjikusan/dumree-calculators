@@ -27,3 +27,7 @@ Run `node --test fee.test.js` with Node.js 22 or newer. Tests include rounding t
 For a side-by-side comparison of two fee schedules, try the [Dumree payment processor comparison](https://trydumree.com/tools/payment-fee-comparison/).
 
 MIT licensed. See LICENSE.
+
+## Online tools
+
+[Use the reverse payment fee calculator online](https://trydumree.com/tools/reverse-fee-calculator/) without signing up. To compare actual monthly results and export reports, [explore Dumree Pro](https://trydumree.com/pricing/).
