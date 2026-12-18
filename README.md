@@ -1,0 +1,19 @@
+# Dumree calculators
+
+Small financial calculators for freelancers and independent businesses. Each one runs offline in a browser. No signup, build step, analytics or network connection required.
+
+[Download the collection](https://github.com/tenjikusan/dumree-calculators/archive/refs/heads/main.zip), extract it and open the index.html file in the calculator folder. Keep the supporting JavaScript files beside it.
+
+| Calculator | What it answers | Published |
+| --- | --- | --- |
+| [Reverse payment fee calculator](reverse-fee-calculator/) | How much should I invoice to keep a target amount after payment fees? | 2026-12-18 |
+
+## Example
+
+To keep $100 with an illustrative 2.9% fee plus $0.30, invoice $103.30. The calculator checks the fee rounded to cents and finds the smallest amount that covers the target.
+
+## Contributing
+
+For a calculation issue, include fictional inputs, the expected output and the rounding rule. Keep personal and customer data out of issues. Run the tests described in each folder before submitting changes.
+
+MIT licensed. You can also use [Dumree’s web calculators](https://trydumree.com/tools/) without downloading anything.
