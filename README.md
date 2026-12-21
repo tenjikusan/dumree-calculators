@@ -9,6 +9,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Reverse payment fee calculator](reverse-fee-calculator/) | How much should I invoice to keep a target amount after payment fees? | 2026-12-18 |
 | [Freelance hourly rate calculator](freelance-hourly-rate-calculator/) | What hourly rate covers my income goal and costs? | 2026-12-19 |
 | [SaaS MRR and ARR calculator](saas-mrr-arr-calculator/) | What is my recurring revenue across monthly and annual plans? | 2026-12-20 |
+| [Profit margin calculator](profit-margin-calculator/) | What percentage of revenue do I keep after costs? | 2026-12-21 |
 
 ## Example
 
