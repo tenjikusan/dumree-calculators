@@ -10,6 +10,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Freelance hourly rate calculator](freelance-hourly-rate-calculator/) | What hourly rate covers my income goal and costs? | 2026-12-19 |
 | [SaaS MRR and ARR calculator](saas-mrr-arr-calculator/) | What is my recurring revenue across monthly and annual plans? | 2026-12-20 |
 | [Profit margin calculator](profit-margin-calculator/) | What percentage of revenue do I keep after costs? | 2026-12-21 |
+| [Business runway calculator](business-runway-calculator/) | How long will available funds last after monthly receipts and spending? | 2026-12-22 |
 
 ## Example
 
