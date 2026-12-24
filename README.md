@@ -12,6 +12,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Profit margin calculator](profit-margin-calculator/) | What percentage of revenue do I keep after costs? | 2026-12-21 |
 | [Business runway calculator](business-runway-calculator/) | How long will available funds last after monthly receipts and spending? | 2026-12-22 |
 | [Client profitability calculator](client-profitability-calculator/) | Does a project cover my hourly target including admin time? | 2026-12-23 |
+| [Project deposit calculator](project-deposit-calculator/) | How much should I invoice upfront, at approval and at handoff? | 2026-12-24 |
 
 ## Example
 
