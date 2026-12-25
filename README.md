@@ -13,6 +13,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Business runway calculator](business-runway-calculator/) | How long will available funds last after monthly receipts and spending? | 2026-12-22 |
 | [Client profitability calculator](client-profitability-calculator/) | Does a project cover my hourly target including admin time? | 2026-12-23 |
 | [Project deposit calculator](project-deposit-calculator/) | How much should I invoice upfront, at approval and at handoff? | 2026-12-24 |
+| [Client concentration calculator](client-concentration-calculator/) | Could my remaining clients cover costs if one left? | 2026-12-25 |
 
 ## Example
 
