@@ -14,6 +14,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Client profitability calculator](client-profitability-calculator/) | Does a project cover my hourly target including admin time? | 2026-12-23 |
 | [Project deposit calculator](project-deposit-calculator/) | How much should I invoice upfront, at approval and at handoff? | 2026-12-24 |
 | [Client concentration calculator](client-concentration-calculator/) | Could my remaining clients cover costs if one left? | 2026-12-25 |
+| [Customer churn calculator](customer-churn-calculator/) | How many paying customers did I retain while adding new accounts? | 2026-12-26 |
 
 ## Example
 
