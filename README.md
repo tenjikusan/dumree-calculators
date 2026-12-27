@@ -15,6 +15,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Project deposit calculator](project-deposit-calculator/) | How much should I invoice upfront, at approval and at handoff? | 2026-12-24 |
 | [Client concentration calculator](client-concentration-calculator/) | Could my remaining clients cover costs if one left? | 2026-12-25 |
 | [Customer churn calculator](customer-churn-calculator/) | How many paying customers did I retain while adding new accounts? | 2026-12-26 |
+| [Payout gap calculator](payout-gap-calculator/) | Does a deposit match sales after fees and refunds? | 2026-12-27 |
 
 ## Example
 

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Payout gap calculator | Dumree</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f6f2;color:#152522;font:17px/1.5 system-ui,sans-serif;margin:auto;padding:4vw;max-width:980px}
+header{font-weight:800;letter-spacing:-.04em;font-size:24px;border-bottom:1px solid #cdd6d1;padding-bottom:18px}
+header:before{content:"";display:inline-block;background:#152522;border:7px solid #ffcf32;width:12px;height:12px;border-radius:5px 14px 14px 5px;vertical-align:-4px;margin-right:8px}
+h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.055em;line-height:1.05;margin:48px 0 12px}
+p{color:#42554f;margin:10px 0 26px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin:36px 0 24px}
+section>div,output{padding:clamp(20px,3vw,32px);border-radius:18px;min-width:0}
+section>div{background:white;border:1px solid #ccd6cf}
+label{display:block;font-weight:600}
+input,select,button{font:inherit;color:inherit;padding:10px;border:1px solid #81938a;border-radius:8px;background:white}
+input{display:block;width:100%;margin:5px 0 16px;font-variant-numeric:tabular-nums}
+button{cursor:pointer;border:0;text-decoration:underline;padding:10px 4px;float:right}
+:focus-visible{outline:3px solid #155599;outline-offset:3px}
+output{background:#ffcf32;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+strong{display:block;font-size:clamp(22px,3vw,34px);letter-spacing:-.04em;margin-bottom:36px;line-height:1.2}
+output div{display:block;border-top:1px dashed #836b18;padding:14px 0}
+small{display:block;margin-bottom:14px;font-weight:700;letter-spacing:.06em}
+</style>
+<header>dumree</header>
+<main>
+<h1>Payout gap calculator</h1>
+<p>Does your deposit match the sales on one payout statement? Enter positive amounts or zero in one currency.</p>
+<section aria-label="Reconcile one payout"><div>
+<label>Currency <select><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Gross sales<input inputmode="decimal" value="4800"></label>
+<label>Refunds deducted<input inputmode="decimal" value="200"></label>
+<label>Fees deducted<input inputmode="decimal" value="140"></label>
+<label>Actual deposit<input inputmode="decimal" value="4400"></label>
+<button type="button">Reset example</button></div>
+<output aria-live="polite"><noscript>Enable JavaScript to calculate.</noscript></output></section>
+<h2>Why is the deposit $60 lower?</h2>
+<p>$4,800 in gross sales minus $200 in refunds and $140 in fees leaves an expected $4,460. Subtract the $4,400 deposit to get a $60 gap. A negative gap means the deposit was higher.</p>
+<p>Use a single payout ID. Compare its settlement report with the bank credit. Check reserves, disputes, taxes, timing and conversion before calling a difference a loss. Do not subtract fees twice or combine currencies. This estimates a settlement, not profit.</p>
+</main><script src="payout.js"></script></html>
