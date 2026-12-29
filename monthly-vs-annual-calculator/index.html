@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monthly vs annual subscription calculator</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8fa;color:#102637;font:1rem/1.5 system-ui;margin:0}main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15;font-size:clamp(1.6rem,5vw,2.6rem)}fieldset{margin:0;border:1px solid #64818c;background:white;min-width:0;padding:1rem;border-radius:1rem}
+label,button,output,output span,strong{display:block}label{margin-bottom:.8rem}input,select,button{font:inherit;padding:.65rem;width:100%;border:1px solid #64818c;border-radius:.4rem}
+button{background:#124d57;color:white;cursor:pointer}output{padding:1rem;background:#d6f4e7;border-radius:1rem;margin-top:1rem;overflow-wrap:anywhere}output span+span{margin-top:.6rem}
+@media(min-width:36rem){strong{float:right}output span{display:flow-root}}
+</style></head><body><main>
+<h1>Monthly vs annual subscription calculator</h1>
+<p>How many months will you actually use the tool? Compare monthly bills with one nonrefundable year paid upfront.</p>
+<fieldset><legend>Compare one year</legend>
+<label>Currency (labels only)<select name="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Monthly price<input inputmode="decimal" name="monthly" value="15"></label>
+<label>Annual price<input inputmode="decimal" name="annual" value="150"></label>
+<label>Months you expect to pay for (1–12)<input inputmode="numeric" name="months" value="8"></label>
+<button type="button">Reset example</button></fieldset>
+<output aria-live="polite"></output><noscript>Enable JavaScript to calculate.</noscript>
+<p>At $15 a month, eight months cost $120. Prepaying $150 costs $30 more. At ten months the prices tie. Annual saves money from month eleven.</p>
+<p>Multiply the monthly price by billed months. Divide the annual price by the monthly rate, round down and add one to find the first cheaper month. Compare the same seats and taxes. No refunds, prorating or price changes. Calculated offline in exact cents.</p>
+</main><script src="calculator.js"></script><script src="app.js"></script></body></html>

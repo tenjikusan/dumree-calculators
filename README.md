@@ -17,6 +17,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Customer churn calculator](customer-churn-calculator/) | How many paying customers did I retain while adding new accounts? | 2026-12-26 |
 | [Payout gap calculator](payout-gap-calculator/) | Does a deposit match sales after fees and refunds? | 2026-12-27 |
 | [Invoice aging calculator](invoice-aging-calculator/) | How much is still unpaid, and how long has each balance been overdue? | 2026-12-28 |
+| [Monthly vs annual calculator](monthly-vs-annual-calculator/) | How long must I use a subscription before prepaying saves money? | 2026-12-29 |
 
 ## Example
 
