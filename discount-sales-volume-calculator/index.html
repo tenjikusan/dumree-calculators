@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discount sales volume calculator</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8fa;color:#102637;font:1rem/1.5 system-ui;margin:0}main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15;font-size:clamp(1.6rem,5vw,2.6rem)}fieldset{margin:0;border:1px solid #64818c;background:white;min-width:0;padding:1rem;border-radius:1rem}
+label,button,output,output span,strong{display:block}label{margin-bottom:.8rem}input,select,button{font:inherit;padding:.65rem;width:100%;border:1px solid #64818c;border-radius:.4rem}
+button{background:#124d57;color:white;cursor:pointer}output{padding:1rem;background:#d6f4e7;border-radius:1rem;margin-top:1rem;overflow-wrap:anywhere}output span+span{margin-top:.6rem}
+@media(min-width:36rem){strong{float:right}output span{display:flow-root}}
+</style></head><body><main>
+<h1>Discount sales volume calculator</h1>
+<p>How many extra sales would cover your discount? Use figures for the same product and period.</p>
+<fieldset><legend>Plan a promotion</legend>
+<label>Currency (labels only)<select name="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Regular price per unit<input inputmode="decimal" name="price" value="50"></label>
+<label>Variable cost per unit<input inputmode="decimal" name="cost" value="20"></label>
+<label>Discount (%)<input inputmode="decimal" name="discount" value="20"></label>
+<label>Usual units sold<input inputmode="numeric" name="units" value="100"></label>
+<button type="button">Reset example</button></fieldset>
+<output aria-live="polite"></output><noscript>Enable JavaScript to calculate.</noscript>
+<h2>What happens at 20% off?</h2><p>At $50 per sale with $20 in variable costs, 100 sales contribute $3,000 toward fixed costs and profit. A 20% discount cuts the price to $40 and contribution to $20. You need 150 sales to match $3,000. At 100 sales you give up $1,000.</p>
+<h2>How it works</h2><p>Round the discounted unit price to cents, half up. Subtract variable cost. Divide the original total contribution by this new contribution per unit and round up to whole units.</p><p>Assumes every unit gets the same discount and costs stay fixed per unit. Compare one period with unchanged overhead. Excludes extra marketing costs, returns and changes to percentage fees. This is a sales target, not a demand forecast.</p>
+</main><script src="calculator.js"></script><script src="app.js"></script></body></html>
