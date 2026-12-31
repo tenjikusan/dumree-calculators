@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAC payback calculator</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8fa;color:#102637;font:1rem/1.5 system-ui;margin:0}main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15;font-size:clamp(1.6rem,5vw,2.6rem)}fieldset{margin:0;border:1px solid #64818c;background:white;min-width:0;padding:1rem;border-radius:1rem}
+label,button,output,output span,strong{display:block}label{margin-bottom:.8rem}input,select,button{font:inherit;padding:.65rem;width:100%;border:1px solid #64818c;border-radius:.4rem}
+button{background:#124d57;color:white;cursor:pointer}output{padding:1rem;background:#d6f4e7;border-radius:1rem;margin-top:1rem;overflow-wrap:anywhere}output span+span{margin-top:.6rem}
+@media(min-width:36rem){strong{float:right}output span{display:flow-root}}
+</style></head><body><main>
+<h1>CAC payback calculator</h1>
+<p>How long until your new customers cover what you spent to win them?</p>
+<fieldset><legend>New paying customers</legend>
+<label>Currency (labels only)<select name="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Total sales and marketing spend<input inputmode="decimal" name="spend" value="2500"></label>
+<label>New paying customers<input inputmode="numeric" name="customers" value="20"></label>
+<label>Monthly revenue per customer<input inputmode="decimal" name="revenue" value="30"></label>
+<label>Monthly delivery cost per customer<input inputmode="decimal" name="delivery" value="5"></label>
+<button type="button">Reset example</button></fieldset>
+<output aria-live="polite"></output><noscript>Enable JavaScript to calculate.</noscript>
+<h2>Example</h2><p>Spend $2,500 to acquire 20 paying customers and each costs $125 to acquire. At $30 monthly revenue and $5 monthly delivery cost per customer, the group generates $500 of gross profit per month. It takes five full months to recover $2,500.</p>
+<h2>How it works</h2><p>Divide sales and marketing spend by new paying customers for average acquisition cost (CAC). Round this display to cents, half up. For payback, divide total spend by the group’s monthly gross profit and round up to whole months, without rounding CAC first.</p><p>Match expenses to the customers they acquired, including sales labor. Exclude free signups. Use average monthly revenue and direct service costs per customer. Assumes stable prices, costs and customer count. Cancellations can delay recovery. This measures gross profit, not bank deposit timing.</p>
+</main><script src="calculator.js"></script><script src="app.js"></script></body></html>

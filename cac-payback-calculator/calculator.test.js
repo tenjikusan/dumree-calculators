@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict')
+const payback=require('./calculator.js')
+const example={spend:'2500',customers:'20',revenue:'30',delivery:'5'}
+const run=patch=>payback({...example,...patch})
+assert.deepEqual(Object.values(run({})),[12500n,2500n,50000n,'5'])
+assert.equal(run({spend:'2500.01'})['Full months to recover spend'],'6')
+assert.equal(run({spend:'0'})['Full months to recover spend'],'0')
+assert.deepEqual(Object.values(run({spend:'0.05',customers:'2',revenue:'0.01',delivery:'0'})),[3n,1n,2n,'3'])
+assert.deepEqual(Object.values(run({spend:'0.04',customers:'3',revenue:'0.01',delivery:'0'})),[1n,1n,3n,'2'])
+for(const customers of ['','-2','0','1.5',null])assert.throws(()=>run({customers}),/whole paying/)
+for(const delivery of ['30','31'])assert.throws(()=>run({delivery}),/exceed/)
+for(const spend of ['','-1','2.555','1e3',undefined])assert.throws(()=>run({spend}),/amounts/)

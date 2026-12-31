@@ -19,6 +19,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Invoice aging calculator](invoice-aging-calculator/) | How much is still unpaid, and how long has each balance been overdue? | 2026-12-28 |
 | [Monthly vs annual calculator](monthly-vs-annual-calculator/) | How long must I use a subscription before prepaying saves money? | 2026-12-29 |
 | [Discount sales volume calculator](discount-sales-volume-calculator/) | How many extra units must I sell to cover a discount? | 2026-12-30 |
+| [CAC payback calculator](cac-payback-calculator/) | When will gross profit recover the cost of acquiring new customers? | 2026-12-31 |
 
 ## Example
 
