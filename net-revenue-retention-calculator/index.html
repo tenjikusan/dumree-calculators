@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Net revenue retention calculator</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8fa;color:#102637;font:1rem/1.5 system-ui;margin:0}main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15;font-size:clamp(1.6rem,5vw,2.6rem)}fieldset{margin:0;border:1px solid #64818c;background:white;min-width:0;padding:1rem;border-radius:1rem}
+label,button,output,output span,strong{display:block}label{margin-bottom:.8rem}input,select,button{font:inherit;padding:.65rem;width:100%;border:1px solid #64818c;border-radius:.4rem}
+button{background:#124d57;color:white;cursor:pointer}output{padding:1rem;background:#d6f4e7;border-radius:1rem;margin-top:1rem;overflow-wrap:anywhere}output span+span{margin-top:.6rem}
+@media(min-width:36rem){strong{float:right}output span{display:flow-root}}
+</style></head><body><main>
+<h1>Net revenue retention calculator</h1>
+<p>Did upgrades cover lost subscriptions? Compare the same customers at the start and end of one period.</p>
+<fieldset><legend>Monthly recurring revenue</legend>
+<label>Currency (labels only)<select name="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Starting MRR<input inputmode="decimal" name="opening" value="10000"></label>
+<label>MRR gained from upgrades<input inputmode="decimal" name="expansion" value="1500"></label>
+<label>MRR lost to downgrades<input inputmode="decimal" name="contraction" value="400"></label>
+<label>MRR lost to cancellations<input inputmode="decimal" name="churned" value="600"></label>
+<button type="button">Reset example</button></fieldset>
+<output aria-live="polite"></output><noscript>Enable JavaScript to calculate.</noscript>
+<h2>Example</h2><p>Start with $10,000 in monthly recurring revenue (MRR). Cancellations remove $600 and downgrades remove $400. Gross retention is 90%. Upgrades add $1,500, so the same customers finish at $10,500, or 105% net retention.</p>
+<h2>How it works</h2><p>Subtract cancellations and downgrades from opening MRR for gross retained revenue. Add expansion for net retained revenue. Divide each by opening MRR and multiply by 100. Percentages round half up to two decimals.</p><p>Compare each starting account at two dates in one currency. Count its net change once. A customer who downgraded and then left counts only as a cancellation at their opening MRR. Exclude new accounts, one-time fees and reactivations outside the starting group. Convert annual plans to monthly amounts first.</p>
+</main><script src="calculator.js"></script><script src="app.js"></script></body></html>

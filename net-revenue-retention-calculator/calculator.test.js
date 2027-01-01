@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict')
+const retention=require('./calculator.js')
+const example={opening:'10000',expansion:'1500',contraction:'400',churned:'600'}
+const run=patch=>retention({...example,...patch})
+assert.deepEqual(Object.values(run({})),[10500n,9000n,1050000n,100000n])
+assert.deepEqual(Object.values(run({expansion:'0',churned:'9600'})),[0n,0n,0n,1000000n])
+assert.deepEqual(Object.values(run({opening:'32',expansion:'0',contraction:'0',churned:'0.01'})),[9997n,9997n,3199n,1n])
+assert.deepEqual(Object.values(run({opening:'2',expansion:'0.01',contraction:'0',churned:'0'})),[10050n,10000n,201n,0n])
+assert.equal(run({opening:'0.32',expansion:'0',contraction:'0',churned:'0.31'})['Net revenue retention'],313n)
+assert.throws(()=>run({opening:'0'}),/positive/)
+assert.throws(()=>run({churned:'9601'}),/exceed/)
+assert.throws(()=>run({churned:'9600'}),/Expansion/)
+for(const expansion of ['','-1','2.555','1e3',undefined])assert.throws(()=>run({expansion}),/amounts/)
