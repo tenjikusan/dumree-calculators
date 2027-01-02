@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sinking fund calculator</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f8fa;color:#102637;font:1rem/1.5 system-ui;margin:0}main{max-width:44rem;margin:auto;padding:1.25rem}
+h1{line-height:1.15;font-size:clamp(1.6rem,5vw,2.6rem)}fieldset{margin:0;border:1px solid #64818c;background:white;min-width:0;padding:1rem;border-radius:1rem}
+label,button,output,output span,strong{display:block}label{margin-bottom:.8rem}input,select,button{font:inherit;padding:.65rem;width:100%;border:1px solid #64818c;border-radius:.4rem}
+button{background:#124d57;color:white;cursor:pointer}output{padding:1rem;background:#d6f4e7;border-radius:1rem;margin-top:1rem;overflow-wrap:anywhere}output span+span{margin-top:.6rem}
+@media(min-width:36rem){strong{float:right}output span{display:flow-root}}
+</style></head><body><main>
+<h1>Sinking fund calculator</h1>
+<p>Will your next big bill be covered? Plan exact deposits and compare them with your current savings pace.</p>
+<fieldset><legend>Plan for one bill</legend>
+<label>Currency (labels only)<select name="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></label>
+<label>Upcoming bill<input inputmode="decimal" name="bill" value="1200"></label>
+<label>Already saved<input inputmode="decimal" name="saved" value="200"></label>
+<label>Deposits before due date<input inputmode="numeric" name="periods" value="6"></label>
+<label>Current amount per deposit<input inputmode="decimal" name="budget" value="150"></label>
+<button type="button">Reset example</button></fieldset>
+<output aria-live="polite"></output><noscript>Enable JavaScript to calculate.</noscript>
+<h2>Example</h2><p>A $1,200 software renewal is six paydays away. With $200 saved, another $150 per payday leaves you $100 short. Set aside $166.67 on each of the first four paydays and $166.66 on each of the last two to cover the bill exactly.</p>
+<h2>How it works</h2><p>Subtract savings from the bill, stopping at zero. Divide the remaining cents by the number of deposits. Give the first deposits one extra cent each until the remainder is used. Compare savings plus planned deposits with the bill to find the shortfall or surplus.</p><p>Use the renewal notice or supplier quote and the balance reserved for this bill alone. Count only deposits that will clear before payment. Assume a fixed bill in one currency, no interest, withdrawals or fees. This estimates a savings schedule and does not move money.</p>
+</main><script src="calculator.js"></script><script src="app.js"></script></body></html>

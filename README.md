@@ -21,6 +21,7 @@ Small financial calculators for freelancers and independent businesses. Each one
 | [Discount sales volume calculator](discount-sales-volume-calculator/) | How many extra units must I sell to cover a discount? | 2026-12-30 |
 | [CAC payback calculator](cac-payback-calculator/) | When will gross profit recover the cost of acquiring new customers? | 2026-12-31 |
 | [Net revenue retention calculator](net-revenue-retention-calculator/) | Did upgrades cover downgrades and cancellations among existing customers? | 2027-01-01 |
+| [Sinking fund calculator](sinking-fund-calculator/) | How much should I set aside each payday for a large upcoming bill? | 2027-01-02 |
 
 ## Example
 
